@@ -233,7 +233,7 @@ jobs:
       - name: Generate diff
         id: diff
         if: github.event_name == 'pull_request'
-        uses: int128/diff-action@5808e847fcbe8a6c943e20d5b372204e99eb2de5 # v2.42.0
+        uses: int128/diff-action@7fbbf09b6d80a50ba592ea396105a57febccb18d # v2.46.0
         with:
           head: ${{ runner.temp }}/source
           base: ${{ runner.temp }}/target
